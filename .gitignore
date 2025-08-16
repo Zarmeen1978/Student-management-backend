@@ -1,0 +1,44 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+
+# Backup & Logs
+*.log
+*.tlog
+*.bak
+*.tmp
+
+# DotCover is a code coverage tool
+*.dotCover
+
+# ASP.NET scaffolding
+ScaffoldingReadMe.txt
+
+# Publish output
+wwwroot/
+*.publishsettings
+*.Publish.xml
+
+# Others
+project.lock.json
+artifacts/
+
+# Rider / JetBrains IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+config.bat
+node_modules
